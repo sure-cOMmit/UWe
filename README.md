@@ -1,29 +1,37 @@
 # YouWeeee
 
 ## Step 1 - Setting up uv
+```bash
+curl -LsSf https://astral.sh/uv/install.sh | sh
+```
 
-## Step 1 - Setting up a simple environment in uv and reproducing it
+## Step 2 - Setting up a simple environment in uv and reproducing it
+Clone the repo:
+```bash
+git clone https://github.com/W-OK-E/YouWeeee.git
+```
 
 This repo follows the following folder structure:
+```bash
 UWe
+|---UWe is the Parent project with some deps 
 |
 ----chimera
 |   |
-|   -----It has some dependencies
-|   hunter
+|   -----It has non-conflicting deps with the parent folder
+|---hunter
 |   |
-|   -----It has two sub folders with manageable dependencies so we can show how a workspace works
-|   sapphire
+|   -----It's dependencies are conflicting with the parent folder
+|---sapphire
 |   |
-|   -----It has two sub folders with conflicting dependencies and cannot be integrated with the base repo
-|   -----So here we need to sort of exclude them from the base workspace
-
+|   -----It's dependencies are conflicting with the parent folder but not folder chimera
+```
 
 Each folder is designed to demonstrate the effectiveness of uv in isloating and manageing environments at lightning speed. But first we will start with a simple environment creation.
 Initialize a uv project in the root of the repo
 
 ```bash
-uv init #Navigate to the folder chimera
+uv init
 
 ```
 
