@@ -1,4 +1,4 @@
-# YouWeeee
+# A simple guide to using uv - the newly crowned king of python package mangers
 
 ## Step 1 - Setting up uv
 ```bash
@@ -176,5 +176,5 @@ uv run --active sapphire/tests.py
 ```
 
 ****************************************************
-This covers almost all of the intricate cases you might face while using uv, for more details please head over to the documentation, it's super cool - https://docs.astral.sh/uv/
+This covers almost all of the intricate cases you might face while using uv, please note that while uv can completely replace pip, conda is still better in some cases, especially when your project has non-pythonic dependencies. For more details please head over to the documentation, it's super cool - https://docs.astral.sh/uv/
 ****************************************************
