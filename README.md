@@ -8,7 +8,7 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 ## Step 2 - Setting up a simple environment in uv and reproducing it
 Clone the repo:
 ```bash
-git clone https://github.com/W-OK-E/YouWeeee.git
+git clone https://github.com/W-OK-E/UWe.git
 ```
 
 This repo follows the following folder structure:
