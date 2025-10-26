@@ -1,4 +1,4 @@
-# A simple guide to using uv - the newly crowned king of python package mangers
+# A simple guide to using uv - the newly crowned king of python package managers
 
 ## Step 1 - Setting up uv
 ```bash
